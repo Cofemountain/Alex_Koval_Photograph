@@ -1,8 +1,9 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 
-// Проксируем /api на локальный Express-сервер, чтобы в разработке не было CORS-ошибок
+// base: './' гарантирует корректные пути к ассетам на GitHub Pages и локально
 export default defineConfig({
+  base: './',
   plugins: [react()],
   server: {
     port: 5173,
@@ -14,4 +15,3 @@ export default defineConfig({
     },
   },
 });
-
