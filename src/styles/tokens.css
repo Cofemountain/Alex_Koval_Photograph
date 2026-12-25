@@ -1,0 +1,50 @@
+/* Единый источник правды для цветов, шрифтов, отступов и радиусов */
+:root {
+  /* Цвета поверхностей */
+  --color-bg-canvas: #ebf2f7;
+  --color-bg-surface: #dce8f0;
+  --color-bg-white: #ffffff;
+  --color-bg-input: #f1f6fa;
+  --color-bg-dark: #0a3354;
+
+  /* Цвета текста */
+  --color-text-primary: #0b3052;
+  --color-text-secondary: #2e5073;
+  --color-text-muted: #5c7b99;
+  --color-text-on-accent: #ffffff;
+  --color-text-on-dark: #f5fafd;
+  --color-text-on-dark-muted: #a7daf5;
+
+  /* Акценты и кнопки */
+  --color-accent: #1d88cc;
+  --color-accent-hover: #1674b0;
+  --color-accent-soft: #a7daf5;
+
+  /* Границы */
+  --color-border: #cbdce8;
+  --color-border-strong: #b4cadb;
+  --color-border-dark: #1b4b72;
+
+  /* Статусы */
+  --color-success-bg: #e3f5ec;
+  --color-success-text: #0f5c37;
+  --color-error-bg: #fdecec;
+  --color-error-text: #a32020;
+
+  /* Типографика */
+  --font-display: 'Oswald', sans-serif;
+  --font-editorial: 'Cormorant Garamond', Georgia, serif;
+  --font-ui: 'Inter', system-ui, -apple-system, sans-serif;
+
+  /* Отступы и сетка */
+  --container-max: 1280px;
+  --page-gutter: clamp(20px, 5vw, 80px);
+  --section-gap: clamp(56px, 7vw, 96px);
+
+  /* Радиусы и переходы */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-pill: 999px;
+  --transition-fast: 180ms ease;
+}
+
